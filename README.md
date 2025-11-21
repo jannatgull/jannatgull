@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi 👋, I'm Jannat Gull
 
-<!--
-**jannatgull/jannatgull** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Data Science Learner | Exploring Data, Building Models, Creating Insights  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 About This Repository
+
+- 📌 This repo contains my **Data Science learning journey**
+- 📊 Practice notebooks of **EDA, Regression, Classification**
+- 🤖 Experiments with **Machine Learning & basic Deep Learning**
+- 🧹 Data cleaning & preprocessing practice
+
+---
+
+## 🧠 Skills I’m Using / Learning
+
+- **Languages:** Python  
+- **Libraries:** NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn  
+- **Concepts:** EDA, Data Visualization, Regression, Classification, Train/Test Split, Model Evaluation
+
+---
+
+## 📂 Folder Structure 
+
+ 
+- `datasets/` → CSV files used in notebooks  
+- `projects/` → Small end-to-end projects  
+
+---
+
+## 📧 Contact
+
+- Reach me at: **jannatgullpoaplxee@gmail.com**
+- Connect with me on LinkedIn: www.linkedin.com/in/jannat-gull-khan-744b5238b
